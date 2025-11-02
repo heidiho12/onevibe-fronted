@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ONE VIBE – Avatar Activatie</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="app">
+    <h1>Activeer je Limited Avatar</h1>
+    <p>Voer hieronder de unieke code in die bij je hoodie zat:</p>
+
+    <div class="row">
+      <input id="ov-code" placeholder="OV-WHT-1234" />
+      <button id="ov-redeem" class="btn">Activeer</button>
+    </div>
+    <p id="ov-redeem-state" class="notice"></p>
+
+    <div id="ov-modal" class="modal">
+      <div id="ov-loader" class="loader">Laden...</div>
+      <iframe id="ov-frame" allow="camera *; microphone *; clipboard-write" style="display:none;"></iframe>
+      <button id="ov-close" class="btn">Sluit</button>
+    </div>
+
+    <div class="row">
+      <span class="notice">Coins: <strong id="ov-coins">0</strong> / Korting: <strong id="ov-pct">0</strong>%</span>
+    </div>
+
+    <model-viewer id="ov-viewer" camera-controls ar auto-rotate></model-viewer>
+    <p id="ov-glb">GLB: —</p>
+    <a id="ov-open-glb" href="#" target="_blank" class="btn" style="display:none">Open Avatar</a>
+    <button id="ov-copy" class="btn">Copy URL</button>
+  </main>
+
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
